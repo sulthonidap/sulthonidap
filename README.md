@@ -1,16 +1,14 @@
-## Hi there 👋
+### Halo, saya Sulthoni 👋
 
-<!--
-**sulthonidap/sulthonidap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer berbasis di Bantul, Yogyakarta. Latar belakang saya S1 Ekonomi Akuntansi,
+jadi saya terbiasa menerjemahkan proses bisnis jadi sistem yang benar-benar jalan.
 
-Here are some ideas to get you started:
+**Stack utama:** TypeScript · JavaScript · Golang · Flutter · REST API · WhatsApp Business Platform
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Yang saya bangun:**
+- Aplikasi web fullstack (API Golang + UI TypeScript)
+- Sistem berbasis WhatsApp Business Platform untuk kebutuhan operasional bisnis
+- Landing page dan aplikasi pendukung UMKM
+
+**Terbuka untuk freelance:** aplikasi Flutter, backend/API Golang,
+setup WhatsApp Business + chatbot untuk UMKM. Remote, dari Yogyakarta untuk di mana saja.
